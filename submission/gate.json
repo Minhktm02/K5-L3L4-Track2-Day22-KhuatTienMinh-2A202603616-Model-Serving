@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+  "max_mean_kld": 0.05,
+  "min_same_top_pct": 90,
+  "max_vi_drop_pts": 5,
+  "why": "Giữ phân phối gần bản gốc 16-bit (mean KLD <= 0.05, trùng token đầu >= 90%) và không để độ chính xác 30 tác vụ vận hành tiếng Việt tụt quá 5 điểm % so với bản tham chiếu."
 }
